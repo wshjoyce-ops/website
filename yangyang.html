@@ -1,0 +1,397 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秧秧 (Yangyang) | 鳴潮角色介紹</title>
+    <meta name="description" content="Detailed introduction for Yangyang from Wuthering Waves.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .official-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 90px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .char-main-container {
+            width: 90%;
+            max-width: 1400px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            z-index: 5;
+        }
+
+        .char-visual {
+            position: relative;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .char-visual img {
+            max-height: 100%;
+            width: auto;
+            filter: drop-shadow(0 0 30px rgba(45, 212, 191, 0.4));
+            animation: floatChar 6s ease-in-out infinite;
+        }
+
+        @keyframes floatChar {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .char-info-panel {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            padding: 3rem;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 40px) 100%, 0 100%);
+        }
+
+        .vertical-name {
+            position: absolute;
+            top: -20px;
+            left: -40px;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-size: 5rem;
+            font-weight: 900;
+            color: rgba(255, 255, 255, 0.05);
+            pointer-events: none;
+            text-transform: uppercase;
+        }
+
+        .char-header {
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 1.5rem;
+        }
+
+        .char-header h1 {
+            font-size: 3.5rem;
+            letter-spacing: 5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .char-header .english-name {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .attr-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .attr-badge i {
+            color: #2dd4bf;
+        }
+
+        /* Tabs System */
+        .tabs {
+            margin-bottom: 2rem;
+        }
+
+        .tab-nav {
+            display: flex;
+            gap: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 2rem;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            color: #94a3b8;
+            padding: 1rem 0;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .tab-btn.active {
+            color: white;
+        }
+
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--accent-color);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .basic-info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 1rem;
+            border-left: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .info-label {
+            font-size: 0.75rem;
+            color: #64748b;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .skill-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .skill-icon-circle {
+            width: 45px;
+            height: 45px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px var(--accent-color);
+        }
+
+        .skill-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .skill-text p {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        .lore-text {
+            line-height: 1.8;
+            color: #cbd5e1;
+            font-size: 1rem;
+        }
+
+        .close-btn {
+            margin-top: 2rem;
+            display: inline-block;
+            padding: 0.8rem 2.5rem;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            font-weight: 700;
+            letter-spacing: 2px;
+            transition: all 0.3s;
+        }
+
+        .close-btn:hover {
+            background: var(--accent-color);
+            color: white;
+            box-shadow: 0 0 20px var(--accent-color);
+        }
+
+        @media (max-width: 1024px) {
+            .char-main-container {
+                grid-template-columns: 1fr;
+                padding-top: 2rem;
+            }
+
+            .char-visual {
+                height: 50vh;
+            }
+
+            .char-info-panel {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source
+                src="https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/video/1766678400000/09vdzt52czi7v71sbl-1766737171778.mp4"
+                type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Wuthering Waves</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">首頁</a></li>
+            <li><a href="index.html#about">關於</a></li>
+            <li><a href="characters.html">角色</a></li>
+            <li><a href="index.html#contact">資訊</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="official-page">
+        <div class="char-main-container">
+            <div class="char-visual">
+                <img src="https://wutheringwaves.kurogames.com/static4.0/assets/yangyang-1b667bc7.png"
+                    alt="秧秧">
+            </div>
+
+            <div class="char-info-panel">
+                <div class="vertical-name">Yangyang</div>
+
+                <header class="char-header">
+                    <span class="english-name">Yangyang</span>
+                    <h1>秧秧</h1>
+                </header>
+
+                <div class="attr-badge">
+                    <i class="fas fa-wind"></i> ⭐⭐⭐⭐ 氣動 | 迅刀
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-nav">
+                        <button class="tab-btn active" onclick="openTab(event, 'basic')">檔案 INFO</button>
+                        <button class="tab-btn" onclick="openTab(event, 'skills')">資料 DATA</button>
+                        <button class="tab-btn" onclick="openTab(event, 'lore')">故事 LORE</button>
+                    </div>
+
+                    <div id="basic" class="tab-content active">
+                        <div class="basic-info-grid">
+                            <div class="info-box">
+                                <div class="info-label">屬性 Element</div>
+                                <div class="info-value">氣動 Aero</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">武器 Weapon</div>
+                                <div class="info-value">迅刀 Sword</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">組織 Affiliation</div>
+                                <div class="info-value">夜歸 Midnight Rangers</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">角色定位 Role</div>
+                                <div class="info-value">輔助 / 充能</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="skills" class="tab-content">
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-feather"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴迴路：傳遞之聲</h4>
+                                <p>攻擊積攢「流響」能量，充滿後可使用重擊釋放強力的風場攻擊，並回復共鳴能量。</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-star"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴解放：風之讚禮</h4>
+                                <p>製造一個巨大的旋風場，持續牽引並聚集周圍的敵人，造成氣動傷害。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="lore" class="tab-content">
+                        <p class="lore-text">
+                            夜歸軍的勘察員，溫柔而堅定的少女。她擁有感知風中訊息的能力，總能第一時間察覺環境的變化。<br><br>
+                            雖然外表柔弱，但為了保護同伴，她會毫不猶豫地挺身而出。「如果風能傳遞聲音，我希望它能帶給你一些安慰。」這是她最真摯的祝願。
+                        </p>
+                    </div>
+                </div>
+
+                <a href="characters.html" class="close-btn">返回列表</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 鳴潮角色介紹 Fan Page. Built with ❤️.</p>
+    </footer>
+
+    <audio id="click-music" src="https://wutheringwaves.kurogames.com/static4.0/assets/click-6f57957c.mp3"></audio>
+    <script src="script.js"></script>
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+
+</html>
+

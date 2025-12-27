@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今汐 (Jinhsi) | 鳴潮角色介紹</title>
+    <meta name="description" content="Detailed introduction for Jinhsi from Wuthering Waves.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent-color: #FFD700;
+        }
+
+        .char-visual img {
+            filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.4));
+        }
+    </style>
+</head>
+
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source
+                src="https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/video/1766678400000/09vdzt52czi7v71sbl-1766737171778.mp4"
+                type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Wuthering Waves</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">首頁</a></li>
+            <li><a href="index.html#about">關於</a></li>
+            <li><a href="characters.html">角色</a></li>
+            <li><a href="index.html#contact">資訊</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="official-page">
+        <div class="char-main-container">
+            <div class="char-visual">
+                <img src="https://wutheringwaves.kurogames.com/static4.0/assets/jinxi-0e048c86.png" alt="今汐">
+            </div>
+
+            <div class="char-info-panel">
+                <div class="vertical-name">Jinhsi</div>
+
+                <header class="char-header">
+                    <span class="english-name">Jinhsi</span>
+                    <h1>今汐</h1>
+                </header>
+
+                <div class="attr-badge">
+                    <i class="fas fa-certificate"></i> ⭐⭐⭐⭐⭐ 衍射 | 長刃
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-nav">
+                        <button class="tab-btn active" onclick="openTab(event, 'basic')">檔案 INFO</button>
+                        <button class="tab-btn" onclick="openTab(event, 'skills')">資料 DATA</button>
+                        <button class="tab-btn" onclick="openTab(event, 'lore')">故事 LORE</button>
+                    </div>
+
+                    <div id="basic" class="tab-content active">
+                        <div class="basic-info-grid">
+                            <div class="info-box">
+                                <div class="info-label">屬性 Element</div>
+                                <div class="info-value">衍射 Spectro</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">武器 Weapon</div>
+                                <div class="info-value">長刃 Broadblade</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">組織 Affiliation</div>
+                                <div class="info-value">今州 Jinzhou</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">角色定位 Role</div>
+                                <div class="info-value">今州令尹</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="skills" class="tab-content">
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-bolt"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴技能：神霓飛芒 / 驚龍破空</h4>
+                                <p>透過疊加「韶光」可釋放威力驚人的「驚龍破空」，造成大範圍衍射傷害。</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-star"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴解放：移歲誅邪</h4>
+                                <p>召喚神龍之力，對範圍內敵人造成毀滅性的衍射傷害。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="lore" class="tab-content">
+                        <p class="lore-text">
+                            今汐是今州的最高領導者「令尹」。她肩負著守護今州的重任，同時與時空之神「角」有著深刻的契約關係。<br><br>
+                            她性格溫柔且堅定，即使在最艱難的時刻，也能如晨曦般照亮百姓的未來。作為令尹，她不僅管理城邦，更能引導群龍之力與敵人交戰。
+                        </p>
+                    </div>
+                </div>
+
+                <a href="characters.html" class="close-btn">返回列表</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 鳴潮角色介紹 Fan Page. Built with ❤️.</p>
+    </footer>
+
+    <audio id="click-music" src="https://wutheringwaves.kurogames.com/static4.0/assets/click-6f57957c.mp3"></audio>
+    <script src="script.js"></script>
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+
+</html>

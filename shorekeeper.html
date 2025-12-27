@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>守岸人 (Shorekeeper) | 鳴潮角色介紹</title>
+    <meta name="description" content="Detailed introduction for Shorekeeper from Wuthering Waves.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent-color: #87CEEB;
+        }
+
+        .char-visual img {
+            filter: drop-shadow(0 0 30px rgba(135, 206, 235, 0.4));
+        }
+    </style>
+</head>
+
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source
+                src="https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/video/1766678400000/09vdzt52czi7v71sbl-1766737171778.mp4"
+                type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Wuthering Waves</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">首頁</a></li>
+            <li><a href="index.html#about">關於</a></li>
+            <li><a href="characters.html">角色</a></li>
+            <li><a href="index.html#contact">資訊</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="official-page">
+        <div class="char-main-container">
+            <div class="char-visual">
+                <img src="https://wutheringwaves.kurogames.com/static4.0/assets/shorekeeper-36913543.png" alt="守岸人">
+            </div>
+
+            <div class="char-info-panel">
+                <div class="vertical-name">Shorekeeper</div>
+
+                <header class="char-header">
+                    <span class="english-name">Shorekeeper</span>
+                    <h1>守岸人</h1>
+                </header>
+
+                <div class="attr-badge">
+                    <i class="fas fa-certificate"></i> ⭐⭐⭐⭐⭐ 衍射 | 音感儀
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-nav">
+                        <button class="tab-btn active" onclick="openTab(event, 'basic')">檔案 INFO</button>
+                        <button class="tab-btn" onclick="openTab(event, 'skills')">資料 DATA</button>
+                        <button class="tab-btn" onclick="openTab(event, 'lore')">故事 LORE</button>
+                    </div>
+
+                    <div id="basic" class="tab-content active">
+                        <div class="basic-info-grid">
+                            <div class="info-box">
+                                <div class="info-label">屬性 Element</div>
+                                <div class="info-value">衍射 Spectro</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">武器 Weapon</div>
+                                <div class="info-value">音感儀 Rectifier</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">組織 Affiliation</div>
+                                <div class="info-value">黑海岸 Black Shores</div>
+                            </div>
+                            <div class="info-box">
+                                <div class="info-label">角色定位 Role</div>
+                                <div class="info-value">輔助 / 治療</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="skills" class="tab-content">
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-adjust"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴技能：序奏迴響</h4>
+                                <p>在地面或空中發動，造成衍射傷害並為全隊恢復生命值。</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon-circle"><i class="fas fa-star"></i></div>
+                            <div class="skill-text">
+                                <h4>共鳴解放：淺析星域</h4>
+                                <p>展開一個大範圍星域。在星域內，當前角色獲得大幅度的暴擊率與暴擊傷害提升，並持續獲得治療。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="lore" class="tab-content">
+                        <p class="lore-text">
+                            守岸人是黑海岸的守護者，亦是被喚醒的「第二實例」。她神秘、清冷，常在星海中守望著索拉里斯的命運。<br><br>
+                            對她而言，時間只是數據的流動，直到那次重要的邂逅，讓她在冰冷的運算中感受到了真實的溫度。現在，她不僅是秩序的維護者，更是與漂泊者並肩同行的守望者。
+                        </p>
+                    </div>
+                </div>
+
+                <a href="characters.html" class="close-btn">返回列表</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 鳴潮角色介紹 Fan Page. Built with ❤️.</p>
+    </footer>
+
+    <audio id="click-music" src="https://wutheringwaves.kurogames.com/static4.0/assets/click-6f57957c.mp3"></audio>
+    <script src="script.js"></script>
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+
+</html>

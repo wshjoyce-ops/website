@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全角色一覽 | 鳴潮角色介紹</title>
+    <meta name="description" content="List of all Wuthering Waves characters.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source
+                src="https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/video/1766678400000/09vdzt52czi7v71sbl-1766737171778.mp4"
+                type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Wuthering Waves</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">首頁</a></li>
+            <li><a href="index.html#about">關於</a></li>
+            <li><a href="index.html#characters">角色</a></li>
+            <li><a href="index.html#contact">資訊</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Official Header Section -->
+    <header class="official-header">
+        <div class="container">
+            <h1 class="resonator-title">Resonators</h1>
+            <p class="resonator-subtitle">共鳴者 | CHARACTERS</p>
+        </div>
+    </header>
+
+    <!-- Characters Grid -->
+    <section id="all-characters" class="section" style="padding-top: 0;">
+        <div class="container layout-wrapper">
+            <aside class="filter-sidebar">
+                <div class="filter-bar">
+                    <div class="filter-btn group active hl">
+                        <img class="icon show" src="hl_icon.png" draggable="false" alt="">
+                        <img class="icon-h" src="hl_icon.png" draggable="false" alt="">
+                        <span class="name">瑝瓏</span>
+                    </div>
+                    <div class="filter-btn group hha">
+                        <img class="icon show" src="hha_icon.png" draggable="false" alt="">
+                        <img class="icon-h"
+                            src="https://wutheringwaves.kurogames.com/static4.0/assets/hha-active-182494e6.png"
+                            draggable="false" alt="">
+                        <span class="name">黑海岸</span>
+                    </div>
+                    <div class="filter-btn group laguna">
+                        <img class="icon show" src="laguna_icon.png" draggable="false" alt="">
+                        <img class="icon-h"
+                            src="https://wutheringwaves.kurogames.com/static4.0/assets/logo-linaxita-small-active-fda78e18.png"
+                            draggable="false" alt="">
+                        <span class="name">拉古那</span>
+                    </div>
+                    <div class="filter-btn group qq">
+                        <img class="icon show" src="qq_icon.png" draggable="false" alt="">
+                        <img class="icon-h"
+                            src="https://wutheringwaves.kurogames.com/static4.0/assets/logo-qq-small-active-d61584a4.webp"
+                            draggable="false" alt="">
+                        <span class="name">七丘</span>
+                    </div>
+                    <div class="filter-btn group xjxy">
+                        <img class="icon show" src="xjxy_icon.png" draggable="false" alt="">
+                        <img class="icon-h" src="xjxy_icon.png" draggable="false" alt="">
+                        <span class="name">星炬學院</span>
+                    </div>
+                    <div class="filter-btn group cxh">
+                        <img class="icon show" src="cxh_icon.png" draggable="false" alt="">
+                        <img class="icon-h" src="cxh_icon.png" draggable="false" alt="">
+                        <span class="name">殘星會</span>
+                    </div>
+                    <div class="filter-btn group unknown">
+                        <img class="icon show"
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAMAAAAPdrEwAAADfmlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNy4xLWMwMDAgNzkuZGFiYWNiYiwgMjAyMS8wNC8xNC0wMDozOTo0NCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo4QzdFMDJEOURDRUYxMUVFQTZGRERGOERBMDhCOEVFQiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpBOEE0MkIzQ0UxMTAxMUVFQjNCMUNENTNGNzYzNkNFNiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpBOEE0MkIzQkUxMTAxMUVFQjNCMUNENTNGNzYzNkNFNiIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjQuNSAoV2luZG93cykiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDplNDkyNmIxNS1jYmQwLTNmNGQtYjdmZS00NGYyNzA0OGI5MDciIHN0UmVmOmRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDo3Yzk3NjFhNy1kZjM2LTZjNDctYTU2Mi1kZTAwMDIzYjE4OGUiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6EpvBTAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAqxQTFRFR3BM4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHhW4CGmwAAAON0Uk5TACIORAELEf4EAwIU+QZHBR54xAkXJHo7IwwHPEFLGg0IJht0+O4KD24VZmj8tPKIRhYTHHtRhMgzRWGeNRguEPUsMOudVz5WdoA0eTo2JU/SWlVUHT0vU+otmL9pW1InQiExQHepGWOHZRKCw3VD+kr02XwyX1ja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"
+                            draggable="false" alt="">
+                        <img class="icon-h"
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAMAAAAPdrEwAAADfmlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNy4xLWMwMDAgNzkuZGFiYWNiYiwgMjAyMS8wNC8xNC0wMDozOTo0NCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo4QzdFMDJEOURDRUYxMUVFQTZGRERGOERBMDhCOEVFQiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpBOEE0MkIzQ0UxMTAxMUVFQjNCMUNENTNGNzYzNkNFNiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpBOEE0MkIzQkUxMTAxMUVFQjNCMUNENTNGNzYzNkNFNiIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjQuNSAoV2luZG93cykiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDplNDkyNmIxNS1jYmQwLTNmNGQtYjdmZS00NGYyNzA0OGI5MDciIHN0UmVmOmRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDo3Yzk3NjFhNy1kZjM2LTZjNDctYTU2Mi1kZTAwMDIzYjE4OGUiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6EpvBTAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAqxQTFRFR3BM4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHhW4CGmwAAAON0Uk5TACIORAELEf4EAwIU+QZHBR54xAkXJHo7IwwHPEFLGg0IJht0+O4KD24VZmj8tPKIRhYTHHtRhMgzRWGeNRguEPUsMOudVz5WdoA0eTo2JU/SWlVUHT0vU+otmL9pW1InQiExQHepGWOHZRKCw3VD+kr02XwyX1ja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"
+                            draggable="false" alt="">
+                        <span class="name">未知</span>
+                    </div>
+                    <div class="filter-btn group other">
+                        <img class="icon show" src="other_icon.png" draggable="false" alt="">
+                        <img class="icon-h" src="other_icon.png" draggable="false" alt="">
+                        <span class="name">其他</span>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="main-content">
+                <div class="project-grid">
+                    <!-- Character 1 -->
+                    <article class="project-card" data-category="hha">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/shorekeeper-f9297df2.png"
+                                alt="守岸人 (Shorekeeper)">
+                        </div>
+                        <div class="project-info">
+                            <h3>守岸人 (Shorekeeper)</h3>
+                            <p>黑海岸守岸人，神秘清冷，超然物外。
+                                她因你的喚醒而生，在漫長的守望中萌生出情感和渴望——守護與世界，與你之間的羈絆。</p>
+                            <div class="project-links">
+                                <a href="shorekeeper.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 2 -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/jinxi-1982d848.png"
+                                alt="今汐 (jinhsi)">
+                        </div>
+                        <div class="project-info">
+                            <h3>今汐 (jinhsi)</h3>
+                            <p>今令尹今汐，她手握崇高的職權，亦肩負沉重的責任。
+                                即使前路艱險，悲鳴如亙古不化的霜雪般盤旋千年。
+                                她也將竭盡全力，從風雪中開闢出屬於人類的未來。</p>
+                            <div class="project-links">
+                                <a href="jinhsi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 3 -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/yinlin-61105ce2.png"
+                                alt="吟霖 (Yinlin)">
+                        </div>
+                        <div class="project-info">
+                            <h3>吟霖 (Yinlin)</h3>
+                            <p>吟霖曾經是治安署的優秀巡尉，成熟可靠，深藏不露。
+                                她善於利用身邊一切資源，調查那些大家接觸不到的罪惡。
+                                看似孤傲冷淡，當獲得她足夠的信任之後，你會明白她藏在艷麗張揚外表下堅強善良的內心。</p>
+                            <div class="project-links">
+                                <a href="yinlin.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Jiyan -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/jiyan-062b7a19.png"
+                                alt="忌炎 (Jiyan)">
+                        </div>
+                        <div class="project-info">
+                            <h3>忌炎 (Jiyan)</h3>
+                            <p>瑝瓏夜歸軍的領軍者忌炎，心懷正義，雷厲風行。
+                                出生於醫學世家的他醫術精湛，細膩體貼。
+                                後來為守一方疆土，護家國安寧，他放棄醫者的身份，拿起了殺敵的武器與殘象抗爭。</p>
+                            <div class="project-links">
+                                <a href="jiyan.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Verina -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/weilinai-b42bb840.png"
+                                alt="維里奈 (Verina)">
+                        </div>
+                        <div class="project-info">
+                            <h3>維里奈 (Verina)</h3>
+                            <p>跟隨新聯邦某先行公約小隊來到今州的女孩，安靜靦腆、體貼可靠。
+                                身為植物育種員的她，有著超越年齡的堅韌。
+                                在團隊中，總是不知不覺承擔起無微不至的後勤角色。 </p>
+                            <div class="project-links">
+                                <a href="verina.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Calcharo -->
+                    <article class="project-card" data-category="other">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/kakaluo-e9fddc54.png"
+                                alt="卡卡羅 (Calcharo)">
+                        </div>
+                        <div class="project-info">
+                            <h3>卡卡羅 (Calcharo)</h3>
+                            <p>跨國獨立傭兵組織「幽靈獵犬」團長，冷靜嚴肅、不怒自威。
+                                曾是流放者的他，幾乎憑一己之力帶領傭兵團威震一方。
+                                雖然他心狠手辣、利益至上，但實際上都是為了保護自家人而用的手段。</p>
+                            <div class="project-links">
+                                <a href="calcharo.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/xiangliyao-046f2574.png"
+                                alt="相里要 (Xiangli Yao)">
+                        </div>
+                        <div class="project-info">
+                            <h3>相里要 (Xiangli Yao)</h3>
+                            <p>今州華胥研究院首席研究員，年輕的多領域專家。
+                                他平易近人、溫和明理，對機關研究擁有獨特的見解與執著的追求。</p>
+                            <div class="project-links">
+                                <a href="xiangliyao.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 3 -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/zhezhi-24e20d1e.png"
+                                alt="折枝 (Zhezhi)">
+                        </div>
+                        <div class="project-info">
+                            <h3>折枝 (Zhezhi)</h3>
+                            <p>以畫為生的委託畫師，文靜腼腆，不善言辭。
+                                偶爾笨拙迷糊的她對繪畫專注認真，有著不可思議的堅持與熱愛。</p>
+                            <div class="project-links">
+                                <a href="zhezhi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Encore -->
+                    <article class="project-card" data-category="hha">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/anke-6996c5e0.png"
+                                alt="安可 (Encore)">
+                        </div>
+                        <div class="project-info">
+                            <h3>安可 (Encore)</h3>
+                            <p>黑海岸客卿安可，古靈精怪、活潑元氣，喜歡用幻想和童話去記述友誼與冒險。
+                                她的身旁總是環繞著兩隻羊咩，它們是安可最好的朋友和守護者。
+                                安可會在黑咩、白咩的陪伴下，把整個世界都走遍！</p>
+                            <div class="project-links">
+                                <a href="encore.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Jianxin -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/jianxin-9368338a.png"
+                                alt="鑒心 (Jianxin)">
+                        </div>
+                        <div class="project-info">
+                            <h3>鑒心(Jianxin)</h3>
+                            <p>生於原野，長於道館的風儀拳傳人，天真爛漫、心如明鏡。
+                                她是純粹、執著和專注的理想代表，擁有追求武術極致的堅決信念。
+                                此時的她正下山遊歷，體味生活百態、世間冷暖。</p>
+                            <div class="project-links">
+                                <a href="jianxin.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 4 -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/changli-498d3608.png"
+                                alt="長離 (Changli)">
+                        </div>
+                        <div class="project-info">
+                            <h3>長離 (Changli)</h3>
+                            <p>今州令尹參事長離，善於洞察並利用人性引敵入局。
+                                作為今汐的老師，她溫柔耐心、循循善誘。
+                                為達成夙願，她將自己置身棋局，與時間博弈，也與毀滅博弈。</p>
+                            <div class="project-links">
+                                <a href="changli.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Camellya -->
+                    <article class="project-card" data-category="hha">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/camellya-813429aa.png"
+                                alt="樁 (Camellya)">
+                        </div>
+                        <div class="project-info">
+                            <h3>樁 (Camellya)</h3>
+                            <p>黑海岸執花椿，自由隨性，自有一種「危險」的吸引力。
+                                她相信這個世界中存在著命運既定的牽繫，且樂意順著這份牽引愉快地遊走世間。</p>
+                            <div class="project-links">
+                                <a href="camellya.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Lingyang -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/lingyang-53e2f8b6.png"
+                                alt="凌陽 (Lingyang)">
+                        </div>
+                        <div class="project-info">
+                            <h3>凌陽 (Lingyang)</h3>
+                            <p>真誠熱烈，善良靈性的異族來客。
+                                於一個偶然的契機，凌陽加入了今州瑞獅團，
+                                希望能用熱情洋溢的「獅子舞」為他人驅散恐懼。</p>
+                            <div class="project-links">
+                                <a href="lingyang.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="laguna">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/cantarella-a20c1883.png"
+                                alt="坎特蕾拉 (Cantarella)">
+                        </div>
+                        <div class="project-info">
+                            <h3>坎特蕾拉 (Cantarella)</h3>
+                            <p>翡薩烈第三十六任家主，坎特蕾拉·翡薩烈。
+                                她用深不見底的眸子望著你，眼中似有幽海翻湧。
+                                你凝視著海底一閃而過的虛影……卻分不清那是潛淵的魚，還是天馬的尾羽。</p>
+                            <div class="project-links">
+                                <a href="cantarella.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 2 -->
+                    <article class="project-card" data-category="xjxy">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/linnai-4c2ff73b.webp"
+                                alt="琳奈 (Lynae)">
+                        </div>
+                        <div class="project-info">
+                            <h3>琳奈 (Lynae)</h3>
+                            <p>琳奈，星炬學院預科班學生，灑脫張揚、不甘束縛。
+                                現在的她能夠自由自在地飆車、揮灑色彩——她的願望便是讓這樣平和美好的學院生活一直繼續下去。</p>
+                            <div class="project-links">
+                                <a href="lynae.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Sanhua -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/sanhua-57e3ff0d.png"
+                                alt=" 散華 (Sanhua)">
+                        </div>
+                        <div class="project-info">
+                            <h3>散華 (Sanhua)</h3>
+                            <p>今汐近衛，沉默寡言但又忠誠可靠。
+                                散華所觀察到的世界和正常認知存在較大差異，體溫也低於常人，可以降低四周氣溫，召喚冰雪。
+                                散華透過修習刀法來穩定心性，既能更加游刃有餘地控制能力，也能紓解使用能力給身體帶來的負荷。</p>
+                            <div class="project-links">
+                                <a href="sanhua.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Chixia -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/chixia-6d4dcff8.png"
+                                alt="熾霞 (Chixia)">
+                        </div>
+                        <div class="project-info">
+                            <h3>熾霞 (Chixia)</h3>
+                            <p>今州巡寧所見習巡尉。
+                                她就像燃不盡的熾火，永遠活力滿滿地躍動在今州的大街小巷。
+                                其中，哪裡有需要幫助的人，哪裡就有她的身影。</p>
+                            <div class="project-links">
+                                <a href="chixia.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Yangyang -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/yangyang-1b667bc7.png"
+                                alt="秧秧 (Yangyang)">
+                        </div>
+                        <div class="project-info">
+                            <h3>秧秧 (Yangyang)</h3>
+                            <p>離家遠行，成長為優秀踏白成員的少女。
+                                比起彰顯自己，秧秧更習慣靜靜陪伴在他人身側，給予他們慰藉。
+                                雖然也曾經歷徘徊與迷茫，但如今，她已明確前行的方向——在不夠完美的世界中成為幫助他人、保護他人的力量。</p>
+                            <div class="project-links">
+                                <a href="yangyang.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 3 -->
+                    <article class="project-card" data-category="laguna">
+                        <div class="project-image">
+                            <img src="	https://wutheringwaves.kurogames.com/static4.0/assets/katixiya-08475889.webp"
+                                alt="卡提希婭 (CARTETHYIA)">
+                        </div>
+                        <div class="project-info">
+                            <h3>卡提希婭 (CARTETHYIA)</h3>
+                            <p>歲主與鳴式的力量在軀體中融合激蕩，將她帶向未知的未來。
+                                不論那未來是光明亦或幽暗，她都會握緊手中的劍，做好準備面對一切。</p>
+                            <div class="project-links">
+                                <a href="cartethyia.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 4 -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/qiuyuan-25c2769d.webp"
+                                alt="仇遠 (Qiu Yuan)">
+                        </div>
+                        <div class="project-info">
+                            <h3>仇遠 (Qiu Yuan)</h3>
+                            <p>仇遠，浪跡於瑝瓏各地的獨行劍客，清冷堅韌、信義不二。
+                                布衣之俠不求冠絕江湖、高居廟堂，但求手中之劍百折不摧，揮之有道。</p>
+                            <div class="project-links">
+                                <a href="chouyuan.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Danjin -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/danjin-29eaad77.png"
+                                alt="丹瑾 (Danjin)">
+                        </div>
+                        <div class="project-info">
+                            <h3>丹瑾 (Danjin)</h3>
+                            <p>單純直率、黑白分明的遊俠。
+                                正在遊歷中體驗世間百態，探尋善惡準則。
+                                雖然路途艱險，少女仍以天下之惡為敵，懲惡揚善，清正世間。</p>
+                            <div class="project-links">
+                                <a href="danjin.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Mortefi -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/motefei-ba0f902f.png"
+                                alt="莫特斐 (Mortefi)">
+                        </div>
+                        <div class="project-info">
+                            <h3>莫特斐 (Mortefi)</h3>
+                            <p>出身於上流階層，為人高傲、外表斯文。
+                                在科研領域天賦異稟，受譽為新聯邦最年輕的天才。
+                                為追求知識，拋下貴族身份，以外聘成員的身份在研究院工作。
+                                只需要示弱服軟，加上好言好語，就能博得莫特斐的好感。</p>
+                            <div class="project-links">
+                                <a href="mortefi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 5 -->
+                    <article class="project-card" data-category="laguna">
+                        <div class="project-image">
+                            <img src="	https://wutheringwaves.kurogames.com/static4.0/assets/xiakong-a4fc0d07.webp"
+                                alt="夏空 (Xia Kong)">
+                        </div>
+                        <div class="project-info">
+                            <h3>夏空 (Xia Kong)</h3>
+                            <p>黎那汐塔的吟遊詩人夏空，自由浪漫、真誠熱烈。
+                                她在旅途中傳頌著聖女與英雄光輝燦爛的詩篇，這些詩唱詠著有關人的一切，包括奇跡，包括動蕩與苦難，也包括死亡與離別。</p>
+                            <div class="project-links">
+                                <a href="xiakong.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 5 -->
+                    <!-- Official Character: Baizhi -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="	https://wutheringwaves.kurogames.com/static4.0/assets/baizhi-296268e0.png"
+                                alt="白芷 (Baizhi)">
+                        </div>
+                        <div class="project-info">
+                            <h3>白芷 (Baizhi)</h3>
+                            <p>兼具條理性和執行力的華胥研究員。
+                                看似冷淡疏離，實則不難接近，只是理性思維主導，習慣了嚴謹而精準地採取行動。
+                                求知之路未有止境，在人類徹底解開「回音」的謎題前，白芷絕不會停下研究的步伐，哪怕這將耗費她的一生。</p>
+                            <div class="project-links">
+                                <a href="baizhi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Taoqi -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/taoqi-afa83547.png"
+                                alt="桃祈 (Taoqi)">
+                        </div>
+                        <div class="project-info">
+                            <h3>桃祈 (Taoqi)</h3>
+                            <p>天工邊防負責人，看似懶散卻十分靠譜。
+                                桃祈既是保護大家，不讓外敵入侵的防線，也是在眾人背後穩穩地托住一切的底線。
+                                總是能夠高效地完成任務，然後享受慢悠悠的生活。
+                                雖然步伐很慢，但其實每一步都在實現自己的構想——一個真正安全的未來。</p>
+                            <div class="project-links">
+                                <a href="taoqi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Aalto -->
+                    <article class="project-card" data-category="hha">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/qiushui-b71310f5.png"
+                                alt="秋水 (Qiushui)">
+                        </div>
+                        <div class="project-info">
+                            <h3>秋水 (Qiushui)</h3>
+                            <p>如霧一般捉摸不透的情報商人，總是對客人笑臉相迎。
+                                據說只要開出好價錢，就能從他手上買到稱心如意的情報。
+                                與安可是一對最佳拍檔，兩人總是結伴而行吵吵鬧鬧。</p>
+                            <div class="project-links">
+                                <a href="Qiushui.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Yuanwu -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/yuanwu-08a9ee12.png"
+                                alt="淵武 (Yuanwu)">
+                        </div>
+                        <div class="project-info">
+                            <h3>淵武 (Yuanwu)</h3>
+                            <p>拳館老闆，舉止謙和有禮，行事從容自如。
+                                既精通雷煌拳術，又深諳養生之道。
+                                儒雅隨和之中有著一種恰到好處的力量感。</p>
+                            <div class="project-links">
+                                <a href="yuanwu.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Youhu -->
+                    <article class="project-card" data-category="hl">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/youhu-461bb244.png"
+                                alt="釉瑚 (Youhu)">
+                        </div>
+                        <div class="project-info">
+                            <h3>釉瑚 (Youhu)</h3>
+                            <p>釉瑚有著與生俱來的鑑寶天賦，能說會道、喜憎分明。
+                                面對珍奇古物，活潑跳脫的她卻會沉下心來細心感知，像在追溯古物的悠長過往。</p>
+                            <div class="project-links">
+                                <a href="youhu.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Official Character: Rover -->
+                    <article class="project-card" data-category="unknown">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/rover1-03a7ef9c.png"
+                                alt="漂泊者(男)(Rover)">
+                        </div>
+                        <div class="project-info">
+                            <h3>漂泊者(男)(Rover)</h3>
+                            <p>身世不明的漂泊者，因某些原因甦醒並踏上旅途，
+                                在旅程中逐漸建立與世界的連接。</p>
+                            <div class="project-links">
+                                <a href="rover.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="xjxy">
+                        <div class="project-image">
+                            <img src="chisaki.webp" alt="千咲 (Chisaki)">
+                        </div>
+                        <div class="project-info">
+                            <h3>千咲 (Chisaki)</h3>
+                            <p>千咲，嚴謹認真，冷靜凜然的星炬學院學生。
+                                大部分問題對她來說都是可以被解構被解決的數理問題，唯真摯的情感永遠無法量化和剪裁——正因掌握著「切斷」，才更加珍惜「相連」。</p>
+                            <div class="project-links">
+                                <a href="chisaki.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 6 -->
+                    <article class="project-card" data-category="hha">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/jiabeilina-a24019f6.webp"
+                                alt="嘉貝莉娜 (Galbrena)">
+                        </div>
+                        <div class="project-info">
+                            <h3>嘉貝莉娜 (Galbrena)</h3>
+                            <p>嘉貝莉娜，既是「永火的惡魔」，亦是狩魔的獵人。
+                                她從無數的生死搏殺和戰火餘燼中走出，穿行於黑暗與烈獄，從一個獵場，趕赴下一個獵場——她的狩獵，永不終結。</p>
+                            <div class="project-links">
+                                <a href="Galbrena.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Character 7 -->
+                    <article class="project-card" data-category="laguna">
+                        <div class="project-image">
+                            <img src="https://wutheringwaves.kurogames.com/static4.0/assets/zanni-015cb01b.webp"
+                                alt="贊妮 (Zanni)">
+                        </div>
+                        <div class="project-info">
+                            <h3>贊妮 (Zanni)</h3>
+                            <p>認真可靠的莫塔里雇員贊妮，大多數情況下秉持例行公事的原則，遊刃有餘地處理一切事務。
+                                堅持數年如一日按時上班的她，也會在工作之餘儘可能地享受自己精心規劃的生活。</p>
+                            <div class="project-links">
+                                <a href="zanni.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Character: Phrolova -->
+                <article class="project-card" data-category="cxh">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/fuluoluo-a9e3af69.webp"
+                            alt="弗洛洛 (Fuluoluo)">
+                    </div>
+                    <div class="project-info">
+                        <h3>弗洛洛 (Fuluoluo)</h3>
+                        <p>殘星會會監弗洛洛，安靜、憂鬱，似乎靠近她就會墜入無盡的憂傷之中。
+                            在生死之間，她譜寫了一篇又一篇曲譜，不斷構築著她心中完美的世界。</p>
+                        <div class="project-links">
+                            <a href="fuluoluo.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Iuno -->
+                <article class="project-card" data-category="qq">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/younuo-e2816fcf.webp"
+                            alt="尤諾 (Younuo)">
+                    </div>
+                    <div class="project-info">
+                        <h3>尤諾 (Younuo)</h3>
+                        <p>負有天才之名的七丘「諭女」，尤諾。
+                            她受命運的青睞，能從月光的流跡中窺見常人所不及的、絕對正確的未來。</p>
+                        <div class="project-links">
+                            <a href="Younuo.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Augusta -->
+                <article class="project-card" data-category="qq">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/augusta-87a7dace.webp"
+                            alt="奧古斯塔 (Augusta)">
+                    </div>
+                    <div class="project-info">
+                        <h3>奧古斯塔 (Augusta)</h3>
+                        <p>奧古斯塔，角鬥場上的不敗冠冕，誕於血與鐵的無畏領袖。
+                            她以平凡之軀成就輝煌，以劍鋒詮釋何為力量。</p>
+                        <div class="project-links">
+                            <a href="augusta.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Lupa -->
+                <article class="project-card" data-category="qq">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/lupa-69de99b0.webp"
+                            alt="露帕 (Lupa)">
+                    </div>
+                    <div class="project-info">
+                        <h3>露帕 (Lupa)</h3>
+                        <p>七丘的明星角鬥士露帕，純粹、野性、熱情，極具天賦。
+                            她會繼續追逐心中喜愛的事物———在賽場上恣意享受競技和展露自我的燃燒時刻。</p>
+                        <div class="project-links">
+                            <a href="lupa.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Lumi -->
+                <article class="project-card" data-category="hl">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/dengdeng-f1f523e0.png"
+                            alt="燈燈 (Dengdeng)">
+                    </div>
+                    <div class="project-info">
+                        <h3>燈燈 (Dengdeng)</h3>
+                        <p>「嗚嗚物流」的領航員，被大家親切地稱為「小太陽」。開朗、自律認真的她現在應該也在物流工作的旅途中，定將貨物準時送達！。</p>
+                        <div class="project-links">
+                            <a href="dengdeng.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Buling -->
+                <article class="project-card" data-category="hha">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/buling-e6918eb2.webp"
+                            alt="卜靈 (Buling)">
+                    </div>
+                    <div class="project-info">
+                        <h3>卜靈 (Buling)</h3>
+                        <p>雲遊四方的「驅鬼」方士，黑海岸客卿卜靈，熱衷於調查和分享各種奇聞趣事。
+                            她精通卜卦算命、風水堪輿、奇門遁甲……透過變賣法寶符籙等各種業務籌措旅行經費，也引導著有需要的人。</p>
+                        <div class="project-links">
+                            <a href="buling.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Brant -->
+                <article class="project-card" data-category="laguna">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/bulante-8e6be2f1.png"
+                            alt="布蘭特 (Bulante)">
+                    </div>
+                    <div class="project-info">
+                        <h3>布蘭特 (Bulante)</h3>
+                        <p>黎那汐塔愚人劇團團長布蘭特，隨性灑脫、自由不羨。
+                            在張揚的「假面」之後，是他對家人、夥伴的珍視，他將引領劇團眾人找到最溫暖的港灣。</p>
+                        <div class="project-links">
+                            <a href="brant.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Phoebe -->
+                <article class="project-card" data-category="laguna">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/feibi-c031192f.png"
+                            alt="菲比 (Feibi)">
+                    </div>
+                    <div class="project-info">
+                        <h3>菲比 (Feibi)</h3>
+                        <p>隱海修會的教士菲比，友善虔誠、穩重得體。
+                            恪守教義、自我約束的聖職者，仍然有著為所愛之物歡欣雀躍的真摯之心。</p>
+                        <div class="project-links">
+                            <a href="feibi.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Rococo -->
+                <article class="project-card" data-category="laguna">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/luokeke-1f77c64c.png"
+                            alt="洛可可 (Ruokeke)">
+                    </div>
+                    <div class="project-info">
+                        <h3>洛可可 (Ruokeke)</h3>
+                        <p>愚人劇團副手、萬能道具師兼即興喜劇演員。
+                            面容平靜、波瀾不驚的她乘着箱子劃過船艙，井井有條地打理着劇團的一切。</p>
+                        <div class="project-links">
+                            <a href="ruokeke.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Carlotta -->
+                <article class="project-card" data-category="laguna">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/kelaita-83f15d78.png"
+                            alt="珂萊塔 (Kelaita)">
+                    </div>
+                    <div class="project-info">
+                        <h3>珂萊塔 (Kelaita)</h3>
+                        <p>莫塔里家族的二小姐，審美品味不凡的投資人，舉止優雅，卻不被規則桎梏。
+                            為了對家族更有利的未來，她在雙重身份間遊走，將某些不便言明的「麻煩」一一解決。</p>
+                        <div class="project-links">
+                            <a href="kelaita.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Character: Rover (Unknown Variant) -->
+                <article class="project-card" data-category="unknown">
+                    <div class="project-image">
+                        <img src="https://wutheringwaves.kurogames.com/static4.0/assets/rover2-5c8a6531.png"
+                            alt="漂泊者(女)(Rover)">
+                    </div>
+                    <div class="project-info">
+                        <h3>漂泊者(女)(Rover)</h3>
+                        <p>身世不明的漂泊者，因某些原因甦醒並踏上旅途，在旅程中逐漸建立與世界的連結。</p>
+                        <div class="project-links">
+                            <a href="rover-female.html" class="link-text">詳細介紹 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="view-more-container" style="text-align: center; margin-top: 3rem;">
+                    <a href="index.html" class="btn secondary">返回首頁</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 鳴潮角色介紹 Fan Page. Built with ❤️.</p>
+    </footer>
+
+    <audio id="click-music" src="https://wutheringwaves.kurogames.com/static4.0/assets/click-6f57957c.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
